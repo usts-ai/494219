@@ -1,0 +1,9 @@
+{
+  "short_name": "Réseau France",
+  "name": "Réseau France — Associations & Territoires",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#002D62",
+  "background_color": "#ffffff"
+}
